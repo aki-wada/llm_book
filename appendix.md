@@ -11,8 +11,9 @@
 | MacBook Air M2/M3 (8GB) | 8GB | 15万円〜 | Gemma 3 4B, Qwen3-4B | 入門 |
 | MacBook Air M3/M4 (16GB) | 16GB | 18万円〜 | Qwen3-8B, gpt-oss-20B | 実用 |
 | MacBook Air M3/M4 (24GB) | 24GB | 20万円〜 | Qwen3-8B, Gemma 3 12B | 快適 |
-| MacBook Pro M4 Pro (36GB) | 36GB | 30万円〜 | Qwen3-14B, gpt-oss-120B | 本格 |
-| Mac Studio M4 Max (64GB) | 64GB | 40万円〜 | gpt-oss-120B, 大型モデル | プロ |
+| MacBook Pro M4 Pro (36GB) | 36GB | 30万円〜 | Qwen3-14B, gpt-oss-20B | 本格 |
+| Mac Studio M4 Max (64GB) | 64GB | 40万円〜 | Qwen3-32B, gpt-oss-20B | プロ |
+| Mac Studio / MacBook Pro (96GB) | 96GB | 50万円〜 | gpt-oss-120B など | 研究/プロ |
 | Mac Studio M4 Max (128GB) | 128GB | 60万円〜 | 複数モデル同時運用 | 研究 |
 
 ### Windows PC
@@ -23,7 +24,7 @@
 | RTX 4060 (8GB) | 8GB | 15万円〜 | Qwen3-4B, Gemma 3 4B | 入門 |
 | RTX 4070 (12GB) | 12GB | 20万円〜 | Qwen3-8B | 実用 |
 | RTX 4090 (24GB) | 24GB | 35万円〜 | Qwen3-14B | 快適 |
-| RTX 5090 (32GB) | 32GB | 40万円〜 | gpt-oss-20B, 大型MoE | 本格 |
+| RTX 5090 (32GB) | 32GB | 40万円〜 | gpt-oss-20B, 14Bクラス | 本格 |
 
 > 価格は2026年2月時点の概算。
 
@@ -47,7 +48,7 @@
 
 | モデル名 | 総パラメータ | 稼働 | 形式 | LM Studio検索名 |
 |---|---|---|---|---|
-| gpt-oss-20B | 20B | 5.1B | MoE | `gpt-oss 20b` |
+| gpt-oss-20B | 20B | 3.6B | MoE | `gpt-oss 20b` |
 | gpt-oss-120B | 117B | 5.1B | MoE | `gpt-oss 120b` |
 | Llama 4 Scout | 109B | 17B | MoE | `llama 4 scout` |
 
@@ -58,14 +59,14 @@
 | Gemma 3 4B | 4B | 対応 | `gemma 3 4b` |
 | Gemma 3 12B | 12B | 対応 | `gemma 3 12b` |
 | Qwen3 VL 8B | 8B | 対応 | `qwen3 vl 8b` |
-| GLM-4.5V | 106B (12B稼働) | 対応 | `glm 4.5v` |
+| GLM-4.5V | 106B | 対応 | `glm 4.5v` |
 
 ### 医療特化
 
 | モデル名 | パラメータ | 対応画像 | LM Studio検索名 |
 |---|---|---|---|
-| MedGemma 1.5 4B | 4B | CT/MRI/病理 | `medgemma 4b` |
-| MedGemma 1.5 27B | 27B | テキストのみ | `medgemma 27b` |
+| MedGemma 4B | 4B | 対応（研究・教育用途） | `medgemma 4b` |
+| MedGemma 27B | 27B | テキスト中心（研究・教育用途） | `medgemma 27b` |
 
 ---
 
@@ -273,7 +274,7 @@ Background, Methods, Results, Conclusion の構造で、
 | **ローカルLLM** | 自分のPCで動かすLLM。データが外部に送信されない |
 | **パラメータ** | AIモデルの「知識」を構成する数値。数が多いほど高性能だが大きくなる |
 | **量子化（Quantization）** | モデルを圧縮する技術。Q4=4ビット圧縮が一般的 |
-| **MoE** | Mixture of Experts。質問に応じて一部のパラメータだけ使う省エネ設計 |
+| **MoE** | Mixture of Experts。質問に応じて一部のパラメータだけ使う設計（計算は軽くなることがあるが、必要メモリは別問題） |
 | **GGUF** | ローカルLLM用のモデルファイル形式。LM Studioが対応 |
 | **Q4_K_M** | 4ビット量子化の中品質バージョン。サイズと性能のバランスが良い |
 | **Temperature** | 回答の「創造性」を調整するパラメータ。低いほど正確、高いほど多様 |
@@ -288,7 +289,7 @@ Background, Methods, Results, Conclusion の構造で、
 | **localhost** | 「自分のPC」を意味するネットワーク用語 |
 | **Docker** | アプリケーションを隔離された環境で動かすツール |
 | **SearXNG** | オープンソースの検索エンジン。Web検索連携に使用 |
-| **VOICEVOX** | 無料の日本語音声合成エンジン。118種類の声に対応 |
+| **VOICEVOX** | 無料の日本語音声合成エンジン。多数の声・スタイルに対応 |
 | **Apple Silicon** | Apple製のチップ（M1〜M4シリーズ）。AI処理に適した設計 |
 | **VRAM** | GPUの専用メモリ。NVIDIA GPUの場合、ここにモデルが展開される |
 | **ユニファイドメモリ** | Apple Siliconの設計。CPUとGPUがメモリを共有する |
