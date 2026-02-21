@@ -48,7 +48,7 @@
 
 | モデル名 | 総パラメータ | 稼働 | 形式 | LM Studio検索名 |
 |---|---|---|---|---|
-| gpt-oss-20B | 20B | 3.6B | MoE | `gpt-oss 20b` |
+| gpt-oss-20B | 21B | 3.6B | MoE | `gpt-oss 20b` |
 | gpt-oss-120B | 117B | 5.1B | MoE | `gpt-oss 120b` |
 | Llama 4 Scout | 109B | 17B | MoE | `llama 4 scout` |
 
@@ -67,6 +67,7 @@
 |---|---|---|---|
 | MedGemma 4B | 4B | 対応（研究・教育用途） | `medgemma 4b` |
 | MedGemma 27B | 27B | テキスト中心（研究・教育用途） | `medgemma 27b` |
+| MedGemma 27B（MM） | 27B | 対応（研究・教育用途） | `medgemma 27b` |
 
 ---
 
